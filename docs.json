@@ -582,6 +582,41 @@
       "source": "/teammate/mini-apps",
       "destination": "/teammate/apps",
       "permanent": true
+    },
+    {
+      "source": "/start-here/team-",
+      "destination": "/start-here/team-setup",
+      "permanent": true
+    },
+    {
+      "source": "/security",
+      "destination": "/resources/security",
+      "permanent": true
+    },
+    {
+      "source": "/changelog",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/quickstart",
+      "destination": "/start-here/quickstart",
+      "permanent": true
+    },
+    {
+      "source": "/billing",
+      "destination": "/teammate/lindy-teammate-billing",
+      "permanent": true
+    },
+    {
+      "source": "/start-here/what-is-lindy",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/fundamentals/lindy-101/credits",
+      "destination": "/account-billing/usage",
+      "permanent": true
     }
   ],
   "colors": {
