@@ -19,7 +19,7 @@ Scope matters when answering. Most things exist at both **Personal** and **Team*
 
 Direct readers to **Settings → Billing** for current plans, prices, included credits, and top-up pricing, or to support for Enterprise.
 
-New users can start with free credits, no credit card required; those credits last 7 days. Do not describe direct signups as immediately billed or the free offer as Slack-only. Monthly plan credits reset each billing cycle and do not roll over; purchased top-up credits remain until used. When the workspace runs out, credit-using actions pause until the next reset or an admin adds credits or changes plans. Do not offer automatic overages. Feature availability can vary by plan.
+New users can start with free credits, no credit card required; those credits last 7 days. Do not describe direct signups as immediately billed or the free offer as Slack-only. Plan credits reset once a month on both monthly and annual plans, and unused plan credits do not roll over. Annual billing does not grant a year of credits upfront; credits still arrive one month at a time. Purchased top-up credits remain until used. For rollover or reset questions, point to /account-billing/usage#when-credits-reset. When the workspace runs out, credit-using actions pause until the next reset or an admin adds credits or changes plans. Do not offer automatic overages. Feature availability can vary by plan.
 
 ## Documentation Structure
 - **Start Here** (start-here/): Quickstart, best practices, team setup
