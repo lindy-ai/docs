@@ -3,7 +3,7 @@ title: 'Credits and usage'
 icon: 'gauge-high'
 sidebarTitle: 'Credits and usage'
 description: "Estimate what a task might cost, check what it used, and get work moving again if Lindy pauses."
-keywords: ['usage', 'limits', 'usage warning', 'credits', 'shared credit pool', 'spend cap', 'credit limit', 'teammate credits', 'team usage', 'slack', 'billing', 'over limit', 'paused task', 'top-up']
+keywords: ['usage', 'limits', 'usage warning', 'credits', 'shared credit pool', 'spend cap', 'credit limit', 'teammate credits', 'team usage', 'slack', 'billing', 'over limit', 'paused task', 'top-up', 'rollover', 'roll over', 'credit reset', 'annual plan', 'unused credits', 'expire']
 ---
 
 <div className="credits-usage-guide" />
@@ -12,7 +12,7 @@ keywords: ['usage', 'limits', 'usage warning', 'credits', 'shared credit pool', 
   <img src="/lindy-brand-assets/account-billing/usage/one-pool-whole-team.png" alt="One pool, whole team. Team credits used, with Set credit allocations, Pause routines, and Add credits controls." width="1680" height="944" />
 </Frame>
 
-Credits measure the work Lindy does. Start with the estimates below, then [check your usage](#checking-your-usage) to see what work used or [find out what to do if work stops](#what-happens-when-your-team-hits-the-limit).
+Credits measure the work Lindy does. Start with the estimates below, then [check your usage](#checking-your-usage) to see what work used, see [when credits reset](#when-credits-reset), or [find out what to do if work stops](#what-happens-when-your-team-hits-the-limit).
 
 ## Credit Usage by Feature
 
@@ -156,6 +156,22 @@ When spending checks are enabled for your workspace, Lindy can pause a task that
 
 If your team keeps hitting the limit, [reach out](mailto:support@lindy.ai) and we'll find the right fit.
 
+## When credits reset
+
+Plan credits reset once a month, on monthly and annual plans alike. Unused plan credits don't roll over. At the reset, your balance goes back to your plan's monthly amount, whatever was left.
+
+| Credit type | At the monthly reset |
+| --- | --- |
+| Plan credits, monthly billing | Unused credits expire. A fresh month of credits arrives. |
+| Plan credits, annual billing | The same. You pay for the year, and credits still arrive one month at a time. |
+| Purchased top-ups | Nothing changes. They stay in your balance until you use them. |
+
+Check **Settings → Billing → Credits reset** for your workspace's reset date.
+
+<Frame>
+  <img src="/lindy-brand-assets/account-billing/usage/plan-credits-and-top-ups.png" alt="Plan credits refill every cycle. Top-up credits stay until used." width="1208" height="664" loading="lazy" />
+</Frame>
+
 ## Credit FAQs
 
 <AccordionGroup>
@@ -168,11 +184,11 @@ If your team keeps hitting the limit, [reach out](mailto:support@lindy.ai) and w
   </Accordion>
 
   <Accordion title="Do unused credits roll over?">
-    Unused monthly plan credits expire when they reset. Purchased top-ups stay in your balance until you use them. Check **Settings → Billing → Credits reset** for your workspace's reset date.
+    No. Unused plan credits expire at each monthly reset, on monthly and annual plans alike. Purchased top-ups stay in your balance until you use them. See [when credits reset](#when-credits-reset).
+  </Accordion>
 
-    <Frame>
-      <img src="/lindy-brand-assets/account-billing/usage/plan-credits-and-top-ups.png" alt="Plan credits refill every cycle. Top-up credits stay until used." width="1208" height="664" loading="lazy" />
-    </Frame>
+  <Accordion title="I'm on an annual plan. Do I get a year of credits upfront?">
+    No. Annual billing changes how you pay, not how credits arrive. You still get your plan's credits one month at a time, and unused plan credits expire at each monthly reset. See [when credits reset](#when-credits-reset).
   </Accordion>
 
   <Accordion title="What happens if we run out of credits?">
