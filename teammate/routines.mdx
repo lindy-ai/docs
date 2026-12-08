@@ -1,186 +1,185 @@
 ---
 title: "Routines"
 sidebarTitle: "Routines"
-description: "Set up a job Lindy can run on a schedule or when something happens."
+description: "Set up work for Lindy to run automatically, then edit its instructions, test it, and review what happened."
 icon: "clock-rotate-left"
 ---
 
-<Frame>
-  <img src="/lindy-brand-assets/teammate/routines-suggested-v2.jpg" alt="Suggested routine to surface enterprise replies every weekday at 8:00 AM, with a Set it up button, above the enabled Daily briefs routine." />
-</Frame>
+Use a routine for work Lindy should do on a schedule or when something happens. A routine has a **trigger** that tells Lindy when to start and **instructions** that tell Lindy what to do. You can also choose where to receive the result. For example, you could have Lindy summarize customer feedback every Friday or prepare a brief before each client meeting.
 
-Use a routine for a job Lindy should do again, like drafting a client update every Friday or preparing a brief before a meeting.
+## Find your way around Routines
 
-Each routine has a **trigger** that tells Lindy when to run, a **prompt** that describes the job, and a **destination** for the result.
+Open **Routines** in the sidebar. Use these tabs to find the right routine.
 
-Open the **Routines** page from the left sidebar to review what's running, toggle routines on or off, and add your own with **New**.
+| Tab | What you’ll find |
+| --- | --- |
+| **Personal** | **Your routines**, plus personal features under **Built into Lindy**. **Suggested for you** may appear with ideas based on your work. Click **Set it up** to review a suggestion. |
+| **Workspace** | Team routines and workspace Slack features. Use this tab to see routines that run for the team. Creating and managing them depends on your permissions and the workspace’s Slack setup. |
+| **Discover** | Ready-made routines you can customize, such as **Promise tracker**, **Post-meeting follow-ups**, and **Weekly wrap**. |
 
-## Personal, Workspace, and Discover
+Use **Search routines** in the current tab to find a routine. Click its name to open the details drawer, or use its switch to turn it on or off. Scheduled routines can show their next run in the list. Expand **Off** to find routines you’ve turned off. Use **Select routines** when you want to manage multiple routines at once.
 
-Three tabs at the top of the page:
-
-- **Personal** — run just for you, by your own Lindy. Anyone can create them.
-- **Workspace** — run for the whole team through Lindy Teammate in Slack. Only workspace admins can create and manage these (everyone else sees them marked *"Needs admin"*), and Teammate has to be set up first.
-- **Discover** — a library of ready-made templates you can add in one click.
-
-<div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-  <div className="video-card">
-    <video
-      src="/lindy-brand-assets/teammate/routines-personal-workspace.mp4"
-      autoPlay
-      muted
-      loop
-      playsInline
-      style={{ display: 'block', width: '100%', borderRadius: '16px', maxHeight: 'none' }}
-    />
-  </div>
-</div>
+If **Needs attention** appears at the top, open the flagged routine to see why it needs a look. For example, a routine paused after repeated problems needs you to inspect its recent runs and resume it once the issue is fixed.
 
 ## Built-in routines
 
-Lindy ships with a set of routines you can turn on or off with a toggle, per connected account:
+Open **Personal → Built into Lindy** to find Lindy’s built-in routines. Use the switch for a quick on or off change. Open the routine to see its settings and, where available, its history. For routines with account tabs under **Runs on**, select the email or calendar account you want to configure. Use **Add account** if the connection you need is missing. Some switches apply across accounts, so read the switch label before using it.
 
-| Routine | What it does |
-| --- | --- |
-| **Daily briefs** | Prepares you for your day |
-| **Email drafting** | Drafts email replies in your voice |
-| **Email labeling** | Keeps your inbox organized |
-| **Urgent email alerting** | Alerts you to time-sensitive emails |
-| **Follow-up bumps** | Drafts a bump when sent emails get no reply |
-| **Meeting Recording** | Joins your meetings and takes notes |
-| **Meeting prep** | Gives context on your meetings |
-| **Meeting scheduling** | Coordinates meetings and proposes times |
+| Group | Routine | What it does and what you can configure |
+| --- | --- | --- |
+| Email | **Email drafting** | Saves draft replies for you to review. Set **Drafting instructions**, **Your signature**, and **Learned instructions** for the selected account. [Email drafting](/features/inbox-management/email-drafting) |
+| Email | **Email labeling** | Organizes incoming messages. Review the labeling settings for the selected account. Outlook can offer categories or folders. [Email triage](/features/inbox-management/email-triage) |
+| Email | **Time-sensitive email alerts** | Alerts you to emails that need quick attention. Review **Instructions** and **Delivery channel**. [Email alerts](/features/inbox-management/email-alerting) |
+| Email | **Follow-up bumps** | Drafts a follow-up when a sent email goes unanswered. Use **Draft follow-ups after** to set the delay. [Follow-up bumps](/features/inbox-management/follow-up-bumps) |
+| Meetings | **Meeting recording** | Joins eligible meetings and takes notes. Review **Join meetings**, the notetaker name, recap settings, and **Follow up actions**. [Meetings](/teammate/meeting-library) |
+| Meetings | **Meeting prep** | Gives you context before a meeting. Choose the meetings to cover, when the brief should arrive, and what it should include. Review **Delivery channel**. |
+| Meetings | **Meeting scheduling** | Coordinates meetings and proposes times. Review the meeting provider, default duration, allowed days and hours, and **Custom rules**. |
+| Slack | **Mention summaries** | Catches you up when you’re mentioned in a long Slack thread. Choose where summaries appear under **Send summaries to**. |
+| Slack | **Slack follow-up reminders** | Reminds you about Slack requests you made or need to answer. Review whether and where Lindy can post nudges in threads. |
+| Every day | **Daily briefs** | Summarizes your day and upcoming meetings. Choose when it runs, which calendars to include, and its **Delivery channel**. |
 
-Flip any of them on or off any time. Turning one off stops it without removing it.
+When available, **Workspace → Built into Lindy** also includes **Proactive Slack reactions** and **Busy channel summaries**. Open each to see its controls. If a setting is unavailable, check the Slack connection and your workspace permissions.
 
 ## Add a template from Discover
 
-Discover has ready-made templates, grouped by area (Recommended, Email & comms, Calendar & meetings, Work, Workspace). Each card shows a status:
-
-- **Ready** — add it in one click.
-- **Needs setup** — shows exactly what's missing (like Gmail, Google Calendar, Slack, or meetings) with a **Connect** action right there.
-- **Needs admin** — a team template you can add once a workspace admin sets it up.
-
-Click any card to preview its trigger, scope, and prompt before you add it. A few good ones to start with:
-
-- **Morning briefing** — preps you for the day
-- **End-of-day review** — wraps today, preps tomorrow
-- **Weekly wrap** — summarizes your week
-- **Promise tracker** — tracks follow-ups you promise in email
-- **Post-meeting follow-ups** — drafts a follow-up after client meetings
-- **Calendar audit** — suggests meetings to decline or move on heavy days
-- **Channel digest** — posts a combined digest of Slack channels to the team
-
-<div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-  <div className="video-card">
-    <video
-      src="/lindy-brand-assets/teammate/adding-templates.mp4"
-      autoPlay
-      muted
-      loop
-      playsInline
-      style={{ display: 'block', width: '100%', borderRadius: '16px', maxHeight: 'none' }}
-    />
-  </div>
-</div>
+1. Open **Discover** and browse the categories or search for a routine.
+2. Click a template to open its setup. Check the scope, trigger, and instructions. If Lindy asks for a connection or setup step, complete it before turning on the routine.
+3. Replace example names, channels, and criteria with your own. Review who will see the result before creating a workspace routine.
+4. Click **Create and turn on** when the draft is ready. **Discard** closes the draft without adding the routine.
 
 ## Create your own
 
-Connect the tools for the job, then describe it in Lindy chat. For a weekly client update, try:
+<Steps>
+  <Step title="Describe the job">
+    In **Routines**, open **Personal** or **Workspace**, then click **New routine**. Pick the scope for the job. Type in **Describe your routine**, use the microphone, or start from a suggestion. Include when it should run, what Lindy should look at, and what you want back.
 
-> Every Friday at 2 p.m., use the Client Results spreadsheet to draft this week's update for Acme. Include what changed, what shipped, and what's next. Deliver the draft to Lindy chat for me to review.
+    > Every Friday at 2 p.m. Pacific, read this week’s entries in the Client Results spreadsheet. Summarize what changed and list anything that still needs review. Save the summary in Lindy. If there are no new entries, skip the summary.
+  </Step>
+  <Step title="Review the draft">
+    Click **Review draft**. In **Review your routine**, check the name, description, scope, and **Trigger**. Use **Change trigger** to pick a different source. Use **Edit prompt** to inspect and edit **Instructions**. **Improve**, where shown, can help rewrite the draft. Read the result before creating it.
+  </Step>
+  <Step title="Create the routine and check its first run">
+    **Create and turn on** saves and enables a standard routine. To test before the routine can change anything in a connected app, start with a read-only prompt and a private destination, then [test the saved routine](#test-with-a-dry-run) before adding actions such as posting to Slack. Use the **Routine enabled** switch to pause future automatic runs while you make changes.
+  </Step>
+</Steps>
 
-Replace the spreadsheet and client names with your own. Review the time, instructions, and destination. [Dry-run the routine](#test-with-a-dry-run) on your own data and check the draft before you turn it on.
-
-Prefer to show Lindy the task? Click **Teach a task** at the top of the Routines page to record your screen or upload a process. Follow the [Teach a task guide](/teammate/teach-a-task) to turn it into a skill and routine.
-
-Click **New** to open the create drawer. The easiest path is to type it in the **Describe your routine** box, like *"Every weekday at 9, summarize my unread email and Slack mentions."* Lindy fills in the name, trigger, and schedule for you. Suggestion chips and a shuffle button are there if you want ideas, and **Advanced settings** lets you set the trigger, schedule, delivery channel, and name by hand.
-
-<Frame>
-  <img src="/lindy-brand-assets/teammate/routines-new-button.png" alt="The Routines page with an arrow pointing to the New button in the top right, above the Personal, Workspace, and Discover tabs and the built-in routine cards" />
-</Frame>
+You can also ask Lindy in chat to set up a routine. If the work is easier to demonstrate, click **Teach a task** to record it or upload a process. [Teach a task](/teammate/teach-a-task)
 
 ## Triggers and delivery
 
-- **Triggers.** Run a routine on a **schedule** (daily, weekly, or monthly, the most common), or on an **event**: an email received or sent, a Slack message, a calendar event about to start, a meeting ending, and more. A **Smart Filter** narrows event triggers in plain English, like *"only emails that promise a follow-up,"* so it doesn't fire on everything.
-- **Where results go.** Personal routines deliver to your default proactive channel, Lindy chat, a text message (if your phone is verified), or a Slack DM. Workspace routines post to a Slack thread reply or a specific channel.
-- **Phone calls.** A personal routine can have your Lindy [call someone](/features/phone-line) for you, within calling hours (8 AM to 9 PM their time) and the line's limits. You hear about the call only if the routine asks to be told.
+### Run on a schedule
 
-<Note>
-  Defaults: new routines run **daily at 9:00 AM** until you change it, and deliver to your default proactive channel. Team routines default to a Slack thread reply, and scheduled team digests must target a channel.
-</Note>
+In a saved routine, open **Change when it runs → Change trigger → Scheduled timer**. Select **Daily**, **Weekly**, or **Monthly** and pick the time and days that apply. Use **Add another time** if you need more than one time of day. Check **Time zone** and read the schedule summary before closing the editor. For example, a Friday report for a Pacific-time team should use Pacific time even if you’re traveling. A routine with a more complex schedule may display **A custom schedule**.
 
-## Run this as a script
+### Run when something happens
 
-A normal routine is an alarm that wakes Lindy up to think through your instructions again on every trigger. **Run this as a script** turns those instructions into Python that runs instead.
+Use **Change trigger** and search for the event. The list depends on your scope, connections, and what’s available in your workspace.
 
-Click **Convert** and Lindy writes a script from the routine's current instructions, then switches the routine off so you can inspect and test it. Turn it back on and every trigger runs the script first.
+| Trigger | Example setup |
+| --- | --- |
+| Gmail, Outlook, or Lindy Mail | Start when mail arrives or, where offered, when mail is sent. Select the account and narrow which messages qualify. |
+| Slack | Start when a message arrives or a reaction is added or removed. Choose the workspace or channel and, when offered, who can trigger the routine. |
+| Calendar and meetings | Prepare when a meeting is about to start, summarize when one ends, or handle a calendar or booking change. If **Minutes from the event** is available, use a negative number for before, zero for at the event, or a positive number for after. |
+| Connected app | Choose an app, an event, and the connected account or required source fields. |
+| Webhook received | Save the event source to get its webhook URL. In the calling app, configure the URL and the secret shown in setup. Keep the secret private. |
 
-From there, each run can:
+Under **Rules**, use **+ Add rule** to match a field exposed by the trigger, such as the subject of an email. Use **Plain-language filter** to describe a condition that takes judgment, such as “Only emails where a customer asks to change an existing appointment.” The trigger and its filters decide **whether** the routine starts. **Instructions** decide **what Lindy does** when it starts.
 
-- **Finish on its own** — the run ends without waking Lindy: faster, cheaper, predictable.
-- **Leave Lindy a note** — Lindy wakes up, reads the original instructions plus the note, and handles the part that needs AI or tools.
-- **Crash** — Lindy wakes up to repair and test the script, instead of blindly redoing the routine's work.
+For example, to catch appointment changes, select **Gmail email received**, choose the inbox, and add the appointment filter above. Under **Instructions**, ask Lindy to extract the original appointment time and the requested change, then save a short summary in Lindy for review.
 
-**Works well:** *"Check this public status page every 5 minutes and alert me only when it changes."* The script checks the page and remembers the last value, so most runs end quietly and Lindy only wakes when something changed.
+### Choose where the result goes
 
-**Doesn't:** *"Summarize my unread Gmail."* Scripts don't carry your Lindy credentials or reach your connected Gmail, Slack, or Calendar accounts, so this one would wake Lindy every time anyway.
+Open the saved routine and check **Advanced settings → Delivery** if the routine shows it. A personal timer routine can offer **Only save the result in Lindy** or **Text result to me** when texting is set up. Built-in routines may have a separate **Delivery channel** field with options such as Lindy chat, text message, email, or Slack DM, depending on the routine and your connections.
 
-<Note>
-  Available for personal routines only, not workspace routines.
-</Note>
-
-## Test with a dry run
-
-A dry run fires a routine end to end on your real data and shows you exactly what it would have done, without doing it. Real triggers, real reads, real judgment, and nothing sent, posted, or written. Use it before you trust a routine to run unattended.
-
-Ask Lindy in chat:
-
-- *"Dry-run my morning briefing."*
-- *"Test my promise tracker before I turn it on."*
-
-A dry run tells you three things a glance at the setup can't:
-
-- **The trigger matches what you meant.** Event triggers and Smart Filters are easy to write too broadly. A dry run shows you what actually fired.
-- **The judgment is right.** Read the classifications and drafts, not just the summary. A routine that picks the wrong emails will keep picking the wrong emails, quietly.
-- **Quiet days behave.** Narrow the window to a period with nothing in it and confirm the routine stays silent instead of inventing filler.
-
-<Note>
-  If a routine remembers things between runs, dry-run it twice. The second run has to behave sensibly reading what the first one left behind.
-</Note>
-
-### What a dry run can't cover
-
-The delivery step itself. Sending the email, posting to the channel, or writing to a shared sheet are the actions a dry run exists to suppress, so it can't prove they work.
-
-When you want that leg tested too, point it somewhere safe:
-
-- **Deliver it to yourself** instead of the real recipient.
-- **Write to a copy** or a sheet only you use.
-- **Read the payload** Lindy would have sent, and approve it without sending.
-
-### Script routines
-
-A routine you converted with **Run this as a script** has two layers, and each is tested separately.
-
-- **The script** runs on its own with sends switched off. It does the real reads and the real LLM steps, then prints what it would have delivered. When something is wrong here, the fix belongs in the script, then run it dry again.
-- **The routine around it** is what a dry run covers: the trigger firing on schedule and the instructions handing off to the script correctly. The script can look perfect and still never fire.
+For a workspace routine that needs to post in Slack, review the channel or thread in the setup. A scheduled digest needs a channel because there’s no incoming thread to reply to. If the instructions themselves tell Lindy to send a message, update a record, or make a [phone call](/features/phone-line), review those actions separately from where the routine’s summary goes.
 
 ## Edit and manage
 
-Tune a routine from the Routines page, or just ask Lindy:
+### Update the prompt
 
-- *"Change my morning routine to 9am instead of 8am."*
-- *"Pause my follow-up bumps."*
-- *"What routines are active?"*
+1. Open the routine from **Personal** or **Workspace**.
+2. Under **Lindy does**, click **Edit what Lindy does**.
+3. Edit **Instructions** and click **Save**. Wait for **Saved** before closing.
 
-## Relevant Docs
+Tell Lindy which sources to use, how to decide what matters, what format to return, and when to skip. For example, “Summarize only the last seven days. Group feedback by theme and include a source link for each theme. If there’s nothing new, skip.”
+
+You can also use **Tell Lindy what to change** at the bottom of the drawer. Ask for a specific edit, such as “Include a link to the source for each item.” Review the updated routine before the next run. For built-in routines, use their specific prompt fields when they’re available, such as **Drafting instructions** or **Prep instructions**.
+
+### Change the model
+
+1. Open the saved routine and scroll to **Model** near the bottom of the drawer.
+2. Choose a model from the dropdown. Choose **Auto** to let Lindy use its automatic model selection.
+3. Wait for **Saved**. Use **Test routine** afterward to compare the output on a representative example.
+
+This setting applies to that routine. The available models depend on your workspace and plan. Some built-in routines have their own settings drawer and don’t expose a **Model** dropdown.
+
+### Pause, resume, or remove a routine
+
+Use the switch in the list or **Routine enabled** in the drawer to pause or resume future automatic runs. Open a saved routine to edit its name, description, or icon where those fields are available. **Delete routine** stops future runs and removes the routine from the list. Existing run history stays available until it expires.
+
+For custom routines, check **Routine scope** in the drawer. If you’re eligible to move a personal routine to **My workspace**, review the Slack connections and delivery setup in **Move to workspace** before confirming. Some workspace routines let their owner or an admin grant editing access to specific teammates.
+
+## Advanced settings
+
+Open **Advanced settings** near the bottom of a saved custom routine. The options depend on the trigger and routine type.
+
+| Setting | When to use it |
+| --- | --- |
+| **Learned rules** | Review the corrections Lindy keeps for future runs. Use **Add rule** for a short, specific correction, or edit or remove a stale rule. These rules are separate from trigger **Rules**. |
+| **Delivery** | Set where the routine’s result goes when the field is available. |
+| **Sample trigger** | Paste a representative event or Slack message before testing an event-based routine. Use the kind of input the trigger receives. |
+| **Python script** | Inspect or change a saved script where the routine supports it. |
+
+The **Learn from runs** switch sits above **Advanced settings**. It lets Lindy learn from runs and repair a saved script. Turning learning off keeps the existing instructions, script, and learned rules. Review **Learned rules** if a past correction is affecting new results.
+
+### Run this as a script
+
+For a supported personal routine, turn on **Run a script** in the setup to have Lindy write Python from the instructions. The routine stays off so you can inspect and test the script before enabling it.
+
+A script can finish the job by itself or pass context to Lindy for follow-up. For example, a script can check a public status page, compare it with the previous result, and ask Lindy to notify you only when it changes. Connected Gmail, Slack, or calendar accounts are accessed through Lindy’s tools when Lindy handles that part of the job.
+
+In **Python script**, use `LINDY_TRIGGER_FILE` to read the trigger JSON and `LINDY_STATE_DIR` for files kept between runs. To hand off to Lindy, write JSON with a `context` string to `LINDY_CONTEXT_FILE`. If the script finishes successfully without a context file, the run ends there. Test the script and the full routine before switching it on.
+
+## Test with a dry run
+
+1. Open a saved routine and check that the status says **Saved**.
+2. For an event routine, expand **Advanced settings** and fill in **Sample trigger**. For example, paste a sample customer message that should qualify.
+3. Click **Test routine**, then **Open test run**. You can also open a **Test run** from the routine’s history when it appears.
+4. Read what Lindy found, the result it produced, and any actions it proposed. Test a matching event and an event you want it to skip. If the routine uses state across runs, test it with more than one input.
+
+You can also ask Lindy in chat, “Dry-run my Friday client update and show me what you would do.” Review any approval or action preview before proceeding.
+
+### What a dry run can't cover
+
+A dry run previews the saved routine. To confirm live delivery separately, use a destination you control, such as a private test channel or a copy of the target spreadsheet. For an event routine, also confirm that a real event reaches Lindy after the routine is enabled. Pasting a sample doesn’t verify the external app’s event connection.
+
+## Review run history
+
+Open a routine and look under **Recent runs**. Click **See all runs** for **Run history**. Some built-in routines use a **History** button instead. Select a run to open its task and inspect the result or available error details.
+
+| Status | What to check |
+| --- | --- |
+| **Completed** | Open the result and check that it matches the instructions. If a delivery was expected, check the destination too. |
+| **Skipped** | Read the reason when available. Check your conditions if you expected work to happen. |
+| **Waiting for approval** | Open the run to review the pending action. |
+| **Running** | Open the task to see progress. |
+| **Failed** | Open the run to check the available error and identify what to fix before testing again. |
+
+Use **Needs a look** in **Run history** to focus on runs that need review. Switch back to **All** for the full list. If you expected a run and there’s no entry, start with **Routine enabled**, the time zone or event account, and the trigger’s rules and filter. If the run completed with the wrong result, update **Instructions** or **Learned rules** and test again. If the result is right but didn’t arrive where you expected, check **Delivery** and the destination’s connection.
+
+## Related guides
 
 <CardGroup cols={2}>
+  <Card title="Teach a task" icon="screen-users" href="/teammate/teach-a-task">
+    Show Lindy a process it can repeat.
+  </Card>
   <Card title="Skills" icon="graduation-cap" href="/teammate/skills">
-    Reusable playbooks Lindy picks up on its own
+    Save instructions Lindy can reuse across tasks.
+  </Card>
+  <Card title="Integrations" icon="plug" href="/integrations/overview">
+    Connect the accounts and tools your routines use.
   </Card>
   <Card title="Home" icon="house" href="/teammate/home">
-    Where you talk to Lindy and see what it's done
+    Talk to Lindy and see what it’s done.
   </Card>
 </CardGroup>
