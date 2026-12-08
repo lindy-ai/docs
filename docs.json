@@ -617,6 +617,16 @@
       "source": "/fundamentals/lindy-101/credits",
       "destination": "/account-billing/usage",
       "permanent": true
+    },
+    {
+      "source": "/use-cases/popular-workflows/calendar-prep",
+      "destination": "/features/meeting-assistant/meeting-prep",
+      "permanent": true
+    },
+    {
+      "source": "/fundamentals/lindy-101/human-in-the-loop",
+      "destination": "/start-here/quickstart",
+      "permanent": true
     }
   ],
   "colors": {

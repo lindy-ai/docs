@@ -31,7 +31,7 @@ A switcher at the top of the explorer flips between your scopes:
 | **Team** | Everyone in your workspace | Workspace owners and admins |
 | **System** | Everyone | No one (built in) |
 
-**Personal** files are private and scoped per workspace, so nothing leaks between the workspaces you belong to. **Team** files are shared knowledge for the whole workspace; regular members get a read-only view with a lock banner, and owners and admins can edit. **System** files ship with Lindy and can't be changed.
+**Personal** files are private by default and scoped to their workspace. **Team** files are shared knowledge for the whole workspace; regular members get a read-only view with a lock banner, and owners and admins can edit. **System** files ship with Lindy and can't be changed.
 
 ## Adding files
 
@@ -60,6 +60,14 @@ A switcher at the top of the explorer flips between your scopes:
 <Note>
   Two things to know: empty folders can't be saved (Lindy tracks files, not empty directories), and on a name conflict Lindy either overwrites or keeps both by adding a numbered copy.
 </Note>
+
+## Share a file with specific teammates
+
+1. In **Memory**, go to **Personal** and find the file.
+2. Open its menu and select **Share with people**.
+3. Choose teammates in your workspace, then select **Save access**.
+
+Recipients can download the shared version from **Memory → Shared with me**. To share a newer version after editing the file, open the sharing menu and save access again. To remove someone’s access, deselect them and save.
 
 ## Teach Lindy with files
 
