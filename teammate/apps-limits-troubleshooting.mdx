@@ -21,11 +21,11 @@ If you try to create an app past the limit, Lindy tells you the workspace alread
 
 ## How long things take
 
-Creating an app, restoring a version, and rebuilding after a change take about a minute. If a restore takes longer, Lindy shows that it's still running. Check back in a minute.
+Creating an app can take several minutes. A change or restore also needs time to build and publish. If a restore takes longer, Lindy shows that it's still running. Check back in a minute.
 
 ## Usage limits and pauses
 
-Apps have usage limits on their backend. An app that goes over a limit may pause until the day or month rolls over. Other apps in the workspace keep working.
+Apps share a workspace bandwidth allowance. Extra bandwidth can use workspace credits. If **Apps** shows **Paused: no credits available**, check the bandwidth notice and your workspace billing settings.
 
 AI, image, video, speech, and music features in an app cost credits. They're charged to the person using the app. Work an app does when nobody is there, such as a scheduled job, is charged to the app's creator.
 
@@ -41,7 +41,7 @@ If an app that's working normally keeps hitting a limit, ask Lindy to check the 
 | **Setting up** on an app's card | Lindy is still creating the app. | Wait a minute and reload. |
 | **Setup failed** on an app's card | The app didn't finish being created. | Ask Lindy to try again. If it keeps failing, ask Lindy to delete the failed app and create a new one. |
 | **Not published yet** on an app's card | The app exists but Lindy hasn't built its first version. | Ask Lindy to deploy it. |
-| "We couldn't open this app" | The app doesn't exist, was deleted, or you don't have access. A private app opens only for its creator. | Check with the person who built it. |
+| "We couldn't open this app" | The app doesn't exist, was deleted, or you don't have access. | Check with the person who built it. |
 | "This artifact is private" with **Request access** | Your page access ran out, or you opened a link directly. | Open the app again from **Apps**. |
 | "Open this app from Lindy to sign in." | Your sign-in expired. | Select **Open in Lindy**. |
 
@@ -49,17 +49,17 @@ Learn more about sessions in [Share an app](/teammate/apps-sharing).
 
 ### A build fails
 
-A failed build changes nothing. The live app and its version stay as they were. Lindy gets a list of what went wrong, with the file and line, and fixes it. Ask Lindy to fix the build and try again.
+If a check fails before deployment, the new version won't go live. Ask Lindy to fix the reported problem before trying again.
 
-If two people change the same app at once, one change can be refused because the app moved to a newer version. Ask again and Lindy applies it to the latest version.
+If two people change the same app at once, one change can be refused because the app moved to a newer version. Check **Version history** and ask Lindy to apply your change to the latest version.
 
 ### A publish fails
 
-Sometimes the app's backend is updated but its page can't be published. Ask Lindy to deploy again.
+The backend may have changed even if publication failed. Open the app from **Apps** and compare what you see with **Version history**. Ask Lindy to check what went live before trying again.
 
 ### A restore fails
 
-A restore puts old code back, but it keeps the app's data. If the data no longer fits the old code, the restore fails. Ask Lindy to fix the app forward from the current version instead. If the backend updates but the page can't be published, ask Lindy to deploy again.
+A restore puts old code back, but it keeps the app's data. If the data no longer fits the old code, the restore fails. Ask Lindy to adapt the current version to your data.
 
 ### The app crashes or shows an error
 
@@ -67,7 +67,7 @@ Tell Lindy the app is broken. Lindy reads the errors people hit on the live app 
 
 ## Delete an app
 
-Ask Lindy to delete it. The app's creator and workspace owners and admins can delete it.
+Ask Lindy to delete it. The creator and editors can delete an app. On older apps, workspace owners and admins may still have that permission.
 
 Deleting an app takes its page offline and removes its backend and data. Treat it as permanent.
 
@@ -77,9 +77,8 @@ An app belongs to the person who created it. Lindy has no way to hand an app to 
 
 If the creator is removed from the workspace:
 
-- Apps shared with the workspace, and public apps, keep working for everyone else.
-- Workspace owners and admins can still change, restore, and delete the app.
-- A private app can't be opened by anyone else. An admin can delete it.
+- Removing a member does not by itself make their public or workspace apps private.
+- People with viewer or editor access can still open a private app while they remain active workspace members. Check **Permissions** before the creator leaves.
 - Work that runs as the creator, such as scheduled jobs that call Lindy and webhook deliveries, stops.
 
 If the creator deletes their Lindy account, their apps are deleted with it, including apps shared with the workspace. Deleting a whole workspace deletes its apps.
