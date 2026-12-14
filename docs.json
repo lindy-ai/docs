@@ -620,6 +620,7 @@
           "index",
           "start-here/quickstart",
           "teammate/setup",
+          "teammate/microsoft-teams",
           "use-cases"
         ]
       },
@@ -637,8 +638,7 @@
           "teammate/apps-limits-troubleshooting",
           "teammate/artifacts",
           "features/ad-hoc-tasks",
-          "teammate/slack-commands",
-          "teammate/microsoft-teams"
+          "teammate/slack-commands"
         ]
       },
       {
