@@ -43,27 +43,21 @@ Lindy works in Microsoft Teams the same way it works in Slack: message it in a p
   </Step>
 </Steps>
 
-## Link your account (admin, first time)
+## Link your account
+
+Everyone in the workspace links their own account once. The first person must be a Microsoft 365 admin, because they approve Lindy for the whole organization.
 
 <Steps>
   <Step title="Message Lindy in Teams">
-    Open Lindy in Teams and send any message. Lindy replies with a **Connect your Lindy account** button.
+    Open Lindy in Teams and send any message. Lindy replies with a **Connect your Lindy account** button. Click it to open the **Connect Microsoft Teams** page in Lindy.
   </Step>
-  <Step title="Approve Lindy for your organization">
-    Click the button. A **Connect Microsoft Teams** page opens in Lindy. If you belong to more than one workspace, choose the one to connect. Click **Continue as Microsoft admin**, sign in with your Microsoft admin account, and accept the permissions.
+  <Step title="Approve Lindy (admin, first time only)">
+    If you belong to more than one workspace, choose the one to connect. Click **Continue as Microsoft admin**, sign in with your Microsoft admin account, and accept the permissions. Everyone after you skips this step.
   </Step>
   <Step title="Send the link message">
     The page shows a short message that starts with `connect`. Click **Copy message**, then **Back to Teams**, and send it to Lindy in your private chat. Lindy confirms you're linked and answers your next message.
   </Step>
 </Steps>
-
-## Link your account (everyone else)
-
-Once your admin has linked Teams, anyone in the workspace can link their own account. The steps are the same, without the admin approval:
-
-1. Message Lindy in Teams and click **Connect your Lindy account**.
-2. On the **Connect Microsoft Teams** page, click **Copy message**, then **Back to Teams**.
-3. Send the message to Lindy.
 
 <Frame>
   <img src="/lindy-brand-assets/teams/teams-connect-card.png" alt="Lindy replies in Teams with a Connect Lindy card and a Connect your Lindy account button" />
@@ -73,13 +67,7 @@ Until you link, Lindy only replies with the **Connect your Lindy account** butto
 
 ## Use Lindy in channels
 
-@mention Lindy in a channel post or reply, and it answers in that thread. Each person who mentions Lindy gets an answer based on their own account.
-
-<Warning>
-  Lindy only sees the message that mentions it, not the rest of the channel or thread. Put everything Lindy needs into that message, or paste in the part of the conversation it should use. Asking it to "summarize this channel" won't work yet.
-</Warning>
-
-Lindy can't be added to private channels yet. Use a public channel, a group chat, or your private chat with Lindy.
+@mention Lindy in a channel post or reply, and it answers in that thread. Each person who mentions Lindy gets an answer based on their own account. Put everything Lindy needs into the message that mentions it. See [Current limits](#current-limits).
 
 ## Send routine results to Teams
 
@@ -97,20 +85,22 @@ Lindy can't be added to private channels yet. Use a public channel, a group chat
 </Frame>
 
 <Note>
-  **Teams DM** appears only after you've linked your Teams account. Results go to Teams when the routine runs on its schedule or trigger. **Test routine** shows the result in Lindy only.
+  **Teams DM** appears only after you've linked your Teams account.
 </Note>
 
 ## Manage the connection
 
 Workspace admins manage Teams from the **Microsoft Teams** card under **Settings → Integrations**. The card shows your Microsoft organization and everyone who has linked.
 
-<Frame>
-  <img src="/lindy-brand-assets/teams/teams-integrations-card.png" alt="The Microsoft Teams card in Lindy's Integrations settings, listing linked accounts with Unlink buttons and a Disconnect Teams button" />
-</Frame>
-
 - **Unlink** removes one person. They can link again by messaging Lindy.
 - **Disconnect Teams** unlinks everyone in the workspace and stops Lindy from replying in Teams.
 - **Reconnect Teams** turns it back on. Everyone links again with a fresh link from Lindy, so your team gets the **Connect your Lindy account** button the next time they message it.
+
+## Current limits
+
+- **Lindy only sees the message that mentions it.** It can't read the rest of a channel or thread, so asking it to "summarize this channel" won't work yet. Paste in the part of the conversation it should use.
+- **No private channels.** Use a public channel, a group chat, or your private chat with Lindy.
+- **Test runs stay in Lindy.** Routine results go to Teams only when the routine runs on its schedule or trigger, not from **Test routine**.
 
 ## Troubleshooting
 
