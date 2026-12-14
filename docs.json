@@ -623,6 +623,7 @@
         "group": "Lindy Teammate",
         "pages": [
           "teammate/home",
+          "teammate/computer-use",
           "teammate/meeting-library",
           "teammate/memory",
           "teammate/routines",
