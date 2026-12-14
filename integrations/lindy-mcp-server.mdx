@@ -34,6 +34,17 @@ Connect an AI app to Lindy so it can look up your threads, meetings, and files, 
 
 Access is limited to the workspace you selected and what your Lindy account can see or do there. When something needs your approval, approve it in Lindy.
 
+## Work with app code
+
+In **Settings → AI apps → Connected apps**, check for these additional permissions on the connection.
+
+- **Read app code** lets the AI app list the [apps](/teammate/apps) you can open in this workspace and read their source. Only grant this to an AI app you trust with the code.
+- **Deploy app changes** also requires **Read and act** and **Read app code**. It lets the connection publish changes to apps you created. That code can change app data, use approved credentials, and run for other people who open the app.
+
+Start by asking the AI app to use `list_apps` to find the app and `read_app_source` to read its version and files. Ask to see the proposed changes before publishing.
+
+When you're ready to publish, have the AI app pass the version it read as `baseVersion` to `deploy_app`. If the version has changed, read the latest code and review the differences before trying again.
+
 ## Review or disconnect an app
 
 In **Settings → AI apps → Connected apps**, check each app's access level and when it last used the connection. Select **Disconnect** beside an app to revoke its access to that workspace, or **Disconnect all** to revoke every listed connection.

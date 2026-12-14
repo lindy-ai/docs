@@ -6,32 +6,32 @@ icon: "share-nodes"
 keywords: ["share an app", "app sharing", "public app", "public link", "lindy.link", "private app", "workspace app", "app visibility", "app sign in", "session expired", "request access", "open in lindy", "real-time", "live updates"]
 ---
 
-Every app has a visibility setting. It decides who can open the app and what they can do in it. Ask Lindy to change it in chat. Lindy may ask you to approve the change.
+## Share with people in your workspace
 
-## Who can open it
+On an app you created, open **Apps → More options (…) → Permissions**. Set viewer access and **Edit** separately, then select **Save**.
 
-### Only you
+| Choose | Who gets that permission |
+| --- | --- |
+| **Only me** | You |
+| **Selected people** | You and the active workspace members you select |
+| **Everyone in the workspace** | All active members of your workspace |
 
-By default, apps created in a private conversation start here. Only you can open the app, and only while you're an active member of the workspace.
+Editors can open and use the app even if viewer access says **Only me**. They can also change its code, restore versions, and delete the app. To remove someone's access, check both settings. To keep the app to yourself, choose **Only me** for both.
 
-Workspace owners and admins can still change, restore, and delete it. They can't open a private app that isn't theirs.
+Older apps may let workspace admins edit them. If you see that notice, saving replaces the old rule with your **Edit** choice.
 
-### Workspace
-
-Every active member of your workspace can open the app from **Apps** and use it signed in as themselves. People who didn't create it find it under **Shared with me**.
-
-Anyone who can open the app can use everything it offers. If only some people should see something, such as a settings tab for admins, say so when you ask Lindy to build or change the app.
+People you share with can find the app under **Shared with me**. The app controls which records and actions each person can use. Tell Lindy if you need a view restricted to certain people.
 
 If Lindy builds an app in a shared Slack thread, the app is shared with the workspace. A private app can't be built in a shared thread. Ask Lindy in a direct message or in web chat.
 
-### Public
+## Public
 
-Anyone with the link can open the page, with no Lindy account. Ask Lindy for the app's public link. The link ends in `lindy.link` and never changes.
+Anyone with the public link can open the page without a Lindy account. Create the app first. When it's ready, ask Lindy in chat to make it public and give you its `lindy.link` address. Lindy may ask you to approve the change.
 
-You can't create an app as public. Create it first, then ask Lindy to make it public once it's ready.
+Making the app public clears the selected viewer list. Check your editor list separately. To turn off public access, open **Permissions**, choose who should keep access, and save. Saving these settings turns off public access.
 
 <Warning>
-  Public means public. Anyone on the internet can use the parts of the app that Lindy built for visitors, and they can send them any input. Keep public apps to what you'd put on a website, such as a booking form that saves a request without showing anyone else's.
+  Anyone on the internet can read the data or submit the forms you make available to visitors. Keep public apps to what you'd put on a website, such as a booking form that saves a request without showing anyone else's.
 </Warning>
 
 ## What visitors can and can't do
@@ -46,7 +46,7 @@ A visitor is someone who opens a public link without opening the app from Lindy.
 
 Before sharing a public link, check that its visitor features don't expose private data. Workspace members who want the full app open it from **Apps**, not from the public link.
 
-If you make a public app private or workspace-only again, its visitor features stop working right away. A visitor's browser may keep showing the page itself for a few minutes, but it can't load or change any data.
+If you make a public app private or workspace-only again, its visitor features stop working right away. A browser may still display a cached page for a few minutes. This change cannot take back data someone already saw.
 
 ## Sign in and sessions
 
@@ -75,7 +75,7 @@ Updates live:
 
 Doesn't update live:
 
-- **A new version of the app.** A page that's already open keeps the old version until the person reloads it. On a public page, a reload can take up to about 5 minutes to show the new version.
+- **A new version of the app.** Reload an open page to see changes made by someone else. After an edit from the toolbar, the page can reload automatically or offer **Reload**. On a public page, a reload can take up to about 5 minutes to show the new version.
 - **The app's name inside the page.** Lindy shows a new name in **Apps** at once. The page shows it after the next change to the app.
 - **The Apps page.** Reload it to see apps and changes from other people.
 

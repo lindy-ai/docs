@@ -14,7 +14,7 @@ Open **Apps** in the Lindy sidebar to find apps you've created and apps shared w
 
 ## Create an app
 
-Ask Lindy in chat. Explain what the app should do, what information it needs, and who will use it.
+Open **Apps → Build app** or start a private chat with Lindy. Explain what the app should do, what information it needs, and who will use it.
 
 > Build me a project tracker with a name, owner, due date, and status for each task. Let me add and update tasks, filter by owner, and see what's overdue. Keep it private for now.
 
@@ -28,7 +28,17 @@ Open the link Lindy returns and try it with a few example entries. Apps can save
   <img src="/lindy-brand-assets/mini-apps/project-tracker.png" alt="Example project tracker with task owners, due dates, status, and overdue tasks" />
 </Frame>
 
-Start with the essentials. You can add more fields, views, or features as you use it.
+### Build a dashboard from a script
+
+Paste a script without passwords, API keys, or private records. Include a few sample rows and say what you expect to see.
+
+> Turn this JavaScript calculation into a private dashboard. Show opened, resolved, and remaining requests, with a day filter. Use Tuesday as a check. With 12 opened and 9 resolved, I should see 3 remaining.
+
+```js
+const remaining = (opened, resolved) => opened - resolved
+```
+
+Try the filter and check the result before connecting a live data source.
 
 ## Find an app
 
@@ -37,9 +47,9 @@ Start with the essentials. You can add more fields, views, or features as you us
 | **Discover** | Example apps and published public apps from your workspace. |
 | **Personal** | Apps you created, including ones you've shared. |
 | **Workspace** | Apps in this workspace that are shared with the workspace or public. |
-| **Shared with me** | Workspace or public apps someone else created in this workspace. |
+| **Shared with me** | Apps someone else created that you can open, including apps shared directly with you. |
 
-Use **Search apps** to find an app by name or description in the current tab. Pin an app you use often to bring it to the top of its list.
+Use **Search apps** to find an app by name or description in the current tab. Pin an app you use often to find it under **Pinned**.
 
 ## Start from an example
 
@@ -47,9 +57,20 @@ In **Discover**, choose **Open app** on an example to try it. If the example off
 
 ## Make changes
 
-Tell Lindy which app to update and describe the change. You can adjust its layout, add fields, change how it works, or update its data.
+If you can edit the app, open it from **Apps** and use the Annotate toolbar at the bottom.
 
-For example:
+| To change | What to do |
+| --- | --- |
+| A short piece of text | Choose **Edit**, click the text, and retype it. Press **Enter** to send or **Escape** to cancel. |
+| A button or part of the page | Choose **Edit**, click the target, and check the label in the box. Use **Pick again** if needed. Describe the change and select **Send**. |
+| Several things together | Choose **Comment**, click each spot, and save a note with **Comment**. The notes stay drafts until you send them to Lindy with the arrow. |
+| The whole page | Select **Ask Lindy**, describe the change, and select **Send**. |
+
+Lindy can use credits to draft a change even if it can't publish it. Successful changes go live for everyone who uses the app. Wait for the update, then check the result. Use **Undo** to go back or open **Version history** on the app card.
+
+For a change to how the app stores data or connects to tools, tell Lindy in chat which app to update.
+
+Here are three requests to try.
 
 - "Add a priority field to my project tracker."
 - "Show overdue tasks at the top and add a filter for this week."
@@ -59,33 +80,17 @@ For example:
   <img src="/lindy-brand-assets/mini-apps/make-changes.png" alt="Example of asking Lindy to add a priority field and seeing high, medium, and low priorities in the project tracker" />
 </Frame>
 
-Open the app again to review the result.
+To work on the code in another AI app, see [Use Lindy from other AI apps](/integrations/lindy-mcp-server#work-with-app-code).
 
 ## Choose who can use it
 
-Ask Lindy to keep an app private, share it with your workspace, or make it public. The badge on its card in **Apps** shows its current visibility.
+On an app you created, choose **More options (…) → Permissions**. Choose **Selected people** for viewer access to share with specific workspace members. Give **Edit** access only to people you trust to change or delete the app. Editors can also use it.
 
-| Visibility | Who can open the app |
-| --- | --- |
-| **Only you** | Only the app's creator. |
-| **Workspace** | Active members of your workspace. |
-| **Public** | Anyone with the link, without a Lindy account. |
-
-On an app you manage, open **More options (…) → Who can use this app** to view or change its visibility.
-
-For example: *"Share my project tracker with the workspace so the team can use it."*
-
-<Frame>
-  <img src="/lindy-brand-assets/mini-apps/sharing.png" alt="Illustration of Only you, Workspace, and Public access for a project tracker, with Workspace selected" />
-</Frame>
-
-The app's creator and workspace owners or admins can manage it. Sharing an app doesn't give everyone permission to change its design or settings.
-
-For what visitors can do, how sign-in works, and what updates live, see [Share an app](/teammate/apps-sharing).
+To open the app to people without Lindy accounts, review [what public visitors can do](/teammate/apps-sharing#public) before asking Lindy to make it public.
 
 ## Use data from your tools
 
-If your app needs data from another service, tell Lindy which service and what the app should read or change. An app needs its own permission to use saved API credentials; connecting a tool to Lindy doesn't automatically give every app access.
+If your app needs data from another service, tell Lindy which service and what the app should read or change. An app needs its own permission to use saved API credentials. Connecting a tool to Lindy doesn't automatically give every app access.
 
 Review that access alongside the app's audience, since it can let people using the app work with the connected service.
 
@@ -93,7 +98,7 @@ Review that access alongside the app's audience, since it can let people using t
 
 On the **Apps** page, open the **More options** menu (**...**) on an app you manage and choose **Version history**. Choose **Restore** beside an earlier version, or **Undo last change** to return to the previous one.
 
-Restoring puts that version's code back live as a new version, and takes about a minute. Lindy keeps the latest 50 versions. The app's saved data stays as it is; restoring a version doesn't undo changes to records or recover deleted data.
+Restoring puts that version's code back live as a new version. Lindy keeps the latest 50 versions. The app's saved data stays as it is. Restoring a version doesn't undo changes to records or recover deleted data.
 
 ## Relevant Docs
 
