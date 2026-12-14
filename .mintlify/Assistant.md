@@ -23,7 +23,7 @@ New users can start with free credits, no credit card required; those credits la
 
 ## Documentation Structure
 - **Start Here** (start-here/): Quickstart, best practices, team setup
-- **Teammate** (teammate/): The shared product — setup, home, meeting library (recording + shared folders), files, routines, skills, Teach a task (teammate/teach-a-task), Apps (teammate/apps, teammate/apps-sharing, teammate/apps-limits-troubleshooting), artifacts, Slack commands, Microsoft Teams (teammate/microsoft-teams)
+- **Teammate** (teammate/): The shared product — setup (teammate/setup), Slack setup (teammate/slack-setup), home, meeting library (recording + shared folders), files, routines, skills, Teach a task (teammate/teach-a-task), Apps (teammate/apps, teammate/apps-sharing, teammate/apps-limits-troubleshooting), artifacts, Slack commands, Microsoft Teams (teammate/microsoft-teams)
 - **Features** (features/): Personal-surface capabilities — Booking links (features/booking-links), iMessage & SMS, Phone Calls (features/phone-line), ad hoc tasks, Chrome extension, inbox management (email triage, drafting, alerting, follow-up bumps), meeting assistant (prep, daily brief, recording, scheduling)
 - **Integrations** (integrations/): Connecting tools — overview, credentials, MCP
 - **Plans & Billing**: pricing, credits and usage (account-billing/usage), seats and trials (teammate/lindy-teammate-billing)

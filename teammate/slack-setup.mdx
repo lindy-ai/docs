@@ -1,0 +1,97 @@
+---
+title: "Slack setup"
+sidebarTitle: "Slack setup"
+description: "Add Lindy to Slack, link your teammates, and find Lindy in your DMs and channels."
+icon: "slack"
+keywords: ["slack", "slack setup", "install slack app", "add lindy to slack", "slack bot", "link slack account", "slack dm"]
+---
+
+<div className="academy-lesson">
+  <video
+    src="/lindy-brand-assets/academy/02-slack.mp4"
+    poster="/lindy-brand-assets/academy/02-slack.jpg"
+    controls
+    playsInline
+    preload="metadata"
+    aria-label="Add Lindy to Slack"
+  />
+  <p className="academy-caption">Add Lindy to Slack · 0:50</p>
+</div>
+
+Add Lindy to Slack to work with it in DMs and shared channels. An admin installs it once, then each teammate links their own account. Using Microsoft Teams instead? See [Microsoft Teams setup](/teammate/microsoft-teams).
+
+<Note>
+  Do the general [Setup](/teammate/setup) too: connect your accounts and tools and invite your team.
+</Note>
+
+## Install Lindy in Slack
+
+<Note>
+  New Slack installations require a paid Slack plan. Existing connected workspaces can continue to reconnect on free Slack plans, with the features their plan supports. Slack's AI agent view requires a paid Slack plan.
+</Note>
+
+<Warning>
+  Lindy uses AI and can make mistakes. Check important information and review actions before relying on them.
+</Warning>
+
+<Steps>
+  <Step title="Install Lindy into Slack">
+    From Lindy (signed in), open **Integrations** in the left sidebar. **Set up Lindy Teammate in Slack** sits at the top of the page. Click **Install Slack app**.
+
+    <Frame>
+      <img src="/lindy-brand-assets/teammate/slack-install-app.png" alt="The Integrations page in Lindy with a Set up Lindy Teammate in Slack card at the top and an arrow pointing to the Install Slack app button" />
+    </Frame>
+
+    Slack's standard approval screen opens so you can approve the bot's permissions. Pick your workspace, then click **Allow**. As the installer, you're linked to your Lindy account right away, with no extra step.
+
+    <Frame>
+      <img src="/lindy-brand-assets/teammate/slack-allow-permissions.png" alt="Slack's Allow the Lindy app to access Slack screen, with the workspace picker and an arrow pointing to the Allow button" />
+    </Frame>
+
+    Once it's installed, Slack shows under **Enabled** in your Teammate settings. Open it to confirm the workspace and a status of **Installed**, and to control whether Lindy auto-joins public channels.
+
+    Right after install, Lindy sends you a welcome DM confirming it's connected and explaining how to start.
+  </Step>
+  <Step title="Teammates link with one tap">
+    Everyone else links themselves. The first time a teammate DMs or @mentions Lindy, it doesn't start working yet, it sends one DM with a **Connect Slack to Lindy** button. They tap it, confirm while signed into Lindy, and their Slack identity is bound to their Lindy account. The message they sent is replayed automatically once they're linked, so nothing is lost.
+  </Step>
+</Steps>
+
+## Find Lindy and DM it
+
+Press **⌘ + K** (**Ctrl + K** on Windows) to open Slack search, type **Lindy**, and select **Lindy · App**. That opens your DM with Lindy. Anything you share there stays between you and Lindy.
+
+<Frame>
+  <img src="/lindy-brand-assets/teammate/slack-find-lindy-dm.png" alt="Slack search opened with Command + K, with lindy typed in the search box and the Lindy App result highlighted" />
+</Frame>
+
+## Where Lindy replies
+
+- **DM the bot** to start or continue your own rolling task. Replies come back in the DM.
+- **@mention Lindy in a channel or thread** and it replies inside that thread, never as a new top-level message. Invite the bot to the channel first if it isn't there. Once it's replied, a clear follow-up can continue the thread without re-@mentioning.
+- **Auto-join:** the bot can join public channels when linked teammates join, and leave when the last one does. This is configurable.
+
+<div className="uc-shot">
+  <img src="/lindy-brand-assets/teammate/usecase-sales-v2.jpg" alt="Ryan asks Lindy to find SaaS companies with buying signals. Lindy returns 42 companies, 118 contacts, and 42 outreach drafts; Ryan then asks it to send the top 10 from his inbox." />
+</div>
+
+## What Lindy can do
+
+- **In shared channels and threads:** web search, image generation, public Slack search, and Notion (if your team has connected it). Lindy keeps answers public-safe: it summarizes rather than pasting private data into a public channel.
+- **In your DMs and your own threads:** the full toolset, including calendar scheduling, email, SMS, reminders, and meeting reads.
+- **Extras:** private summaries when you're pulled into a long thread, and follow-up nudges for asks that haven't gotten a reply.
+
+## Guardrails and approvals
+
+Choose which changes Lindy can make automatically and which need your approval in shared Slack threads. Manage these settings in [Integrations](/integrations/overview).
+
+## Relevant Docs
+
+<CardGroup cols={2}>
+  <Card title="Slack commands" icon="slack" href="/teammate/slack-commands">
+    What to say to Lindy in channels and DMs
+  </Card>
+  <Card title="Setup" icon="list-check" href="/teammate/setup">
+    Connect your accounts and tools, and invite your team
+  </Card>
+</CardGroup>
