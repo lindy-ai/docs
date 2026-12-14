@@ -23,7 +23,7 @@ New users can start with free credits, no credit card required; those credits la
 
 ## Documentation Structure
 - **Start Here** (start-here/): Quickstart, best practices, team setup
-- **Teammate** (teammate/): The shared product — setup, home, meeting library (recording + shared folders), files, routines, skills, Teach a task (teammate/teach-a-task), Apps (teammate/apps, teammate/apps-sharing, teammate/apps-limits-troubleshooting), artifacts, Slack commands
+- **Teammate** (teammate/): The shared product — setup, home, meeting library (recording + shared folders), files, routines, skills, Teach a task (teammate/teach-a-task), Apps (teammate/apps, teammate/apps-sharing, teammate/apps-limits-troubleshooting), artifacts, Slack commands, Microsoft Teams (teammate/microsoft-teams)
 - **Features** (features/): Personal-surface capabilities — Booking links (features/booking-links), iMessage & SMS, Phone Calls (features/phone-line), ad hoc tasks, Chrome extension, inbox management (email triage, drafting, alerting, follow-up bumps), meeting assistant (prep, daily brief, recording, scheduling)
 - **Lindy Academy** (academy/): short how-to videos, one page per setup task, each with the steps in text
 - **Integrations** (integrations/): Connecting tools — overview, credentials, MCP
@@ -46,6 +46,7 @@ These are the only pages that exist. The legacy workflow-builder docs (`skills/`
 - "examples" / "what can I ask Lindy to do" → Use cases (use-cases)
 - "approval" / "guardrails" → Integrations (integrations/overview#when-lindy-asks-for-approval). Approval depends on the action, where the job runs, and saved settings. Suggest drafting or dry-running when the reader wants to review a result first.
 - "@mention" / "slack command" / "in a channel" → Slack Commands (teammate/slack-commands)
+- "microsoft teams" / "ms teams" / "teams app" / "connect teams" → Microsoft Teams (teammate/microsoft-teams). Early access. A Microsoft 365 admin who is also a Lindy workspace admin links first; then each person links by messaging Lindy in Teams. In channels, Lindy only sees the message that mentions it; private and shared channels aren't supported. Routines can deliver to a Teams DM.
 - "schedule" / "calendar" / "book" → Scheduling (features/meeting-assistant/scheduling)
 - "booking link" / "booking page" / "single-use link" → Booking links (features/booking-links). Personal booking pages on the owner's connected Google Calendar; guests choose an available time without a Lindy account.
 - "text" / "sms" / "imessage" → iMessage & SMS (features/imessage-sms)
