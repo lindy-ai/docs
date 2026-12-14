@@ -634,7 +634,8 @@
           "teammate/apps-limits-troubleshooting",
           "teammate/artifacts",
           "features/ad-hoc-tasks",
-          "teammate/slack-commands"
+          "teammate/slack-commands",
+          "teammate/microsoft-teams"
         ]
       },
       {
