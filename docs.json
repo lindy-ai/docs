@@ -619,9 +619,15 @@
         "pages": [
           "index",
           "start-here/quickstart",
-          "teammate/setup",
-          "teammate/slack-setup",
-          "teammate/microsoft-teams",
+          {
+            "group": "Setup",
+            "icon": "list-check",
+            "root": "teammate/setup",
+            "pages": [
+              "teammate/slack-setup",
+              "teammate/microsoft-teams"
+            ]
+          },
           "use-cases"
         ]
       },
