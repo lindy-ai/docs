@@ -115,7 +115,7 @@
     },
     {
       "source": "/bot-for-slack",
-      "destination": "/teammate/setup",
+      "destination": "/teammate/slack-setup",
       "permanent": true
     },
     {
@@ -620,6 +620,7 @@
           "index",
           "start-here/quickstart",
           "teammate/setup",
+          "teammate/slack-setup",
           "teammate/microsoft-teams",
           "use-cases"
         ]
