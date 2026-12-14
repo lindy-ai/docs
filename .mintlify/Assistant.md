@@ -23,7 +23,7 @@ New users can start with free credits, no credit card required; those credits la
 
 ## Documentation Structure
 - **Start Here** (start-here/): Quickstart, best practices, team setup
-- **Teammate** (teammate/): The shared product — setup, home, meeting library (recording + shared folders), files, routines, skills, Teach a task (teammate/teach-a-task), Apps (teammate/apps), artifacts, Slack commands
+- **Teammate** (teammate/): The shared product — setup, home, meeting library (recording + shared folders), files, routines, skills, Teach a task (teammate/teach-a-task), Apps (teammate/apps, teammate/apps-sharing, teammate/apps-limits-troubleshooting), artifacts, Slack commands
 - **Features** (features/): Personal-surface capabilities — Booking links (features/booking-links), iMessage & SMS, Phone Calls (features/phone-line), ad hoc tasks, Chrome extension, inbox management (email triage, drafting, alerting, follow-up bumps), meeting assistant (prep, daily brief, recording, scheduling)
 - **Integrations** (integrations/): Connecting tools — overview, credentials, MCP
 - **Plans & Billing**: pricing, credits and usage (account-billing/usage), seats and trials (teammate/lindy-teammate-billing)
@@ -49,7 +49,7 @@ These are the only pages that exist. The legacy workflow-builder docs (`skills/`
 - "text" / "sms" / "imessage" → iMessage & SMS (features/imessage-sms)
 - "phone" / "call me" / "phone number" / "outbound call" → Phone Calls (features/phone-line). Distinguish Lindy’s assigned number from the user’s verified personal number. Other callers have restricted access; do not promise access to private assistant context.
 - "deck" / "sheet" / "report" / "document" → Artifacts (teammate/artifacts)
-- "mini app" / "mini apps" / "build an app" / "app version" → Apps (teammate/apps). Build and change web apps in chat, then open them from Apps. Visibility can be Only you, Workspace, or Public. Restoring a version restores the app's code, not its saved data.
+- "mini app" / "mini apps" / "build an app" / "app version" → Apps (teammate/apps). Build and change web apps in chat, then open them from Apps. People who can edit an app change it with the Annotate toolbar on the app's page. To share an app, open Apps → More options (…) → Permissions and set viewer access (Only me, Selected people, Everyone in the workspace) and Edit separately; editors can also open the app. There is no Public option in Permissions: to make an app public, ask Lindy in chat, and saving Permissions turns public access off. Version history restores the app's code and keeps its saved data. Sharing, public links, and sign-in: teammate/apps-sharing. App limits, usage pauses, failed builds, deleting apps, and what happens when the owner leaves: teammate/apps-limits-troubleshooting.
 - "connect" / "integration" / "tool" / "connect an app" → Integrations (integrations/overview)
 - "api key" / "credential" / "website login" → Credentials (integrations/credentials)
 - "mcp" / "model context protocol" → Ask which direction the reader wants. To give Lindy tools from a hosted MCP server, use MCP servers (integrations/mcp). To connect Claude, ChatGPT, Codex, or another AI app to Lindy, use AI apps (integrations/lindy-mcp-server).
