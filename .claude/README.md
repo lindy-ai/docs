@@ -72,8 +72,22 @@ git checkout pivot
 - **`settings.json`** - Hook configuration (registers the PreToolUse hook)
 - **`hooks/branch-safety.sh`** - Branch protection script
 - **`README.md`** - This file
+- **`pricing-illustrations.mjs`** - Updates example billing figures in the original artwork, captions and alt text from one plan object. This repository is public; `.claude/` is excluded from the docs website, not private on GitHub.
 
 All files are committed to git so everyone gets the same protection.
+
+## Updating billing illustrations
+
+Requires Node 22 or later, Playwright with Chromium installed, and network access to the pinned Inter font from jsDelivr. Inter is [licensed under the SIL Open Font License](https://github.com/rsms/inter/blob/master/LICENSE.txt).
+
+Run from the repository root:
+
+```sh
+node .claude/pricing-illustrations.mjs
+node .claude/pricing-illustrations.mjs --check
+```
+
+The generator reads the original artwork from commit `36eab112e80658a903553b3e028fcc675bab04f7` and replaces only the numeric labels. A shallow clone must fetch that commit first. The five-seat diagrams are fixed examples, not universal starting plans. Edit the single `plan` object for price/credit changes and inspect all three PNGs after generation. `--check` compares captions and alt text only; it does not render or validate image pixels.
 
 ## Testing the hook
 
