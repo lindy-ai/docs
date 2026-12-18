@@ -1,0 +1,88 @@
+---
+title: "Microsoft Teams"
+sidebarTitle: "Microsoft Teams"
+description: "Add Lindy to Microsoft Teams, link your account, and work with Lindy in chats, channels, and routine deliveries."
+icon: "/images/microsoft-teams.svg"
+keywords: ["microsoft teams", "teams", "ms teams", "teams app", "teams bot", "connect teams", "office 365", "microsoft 365"]
+---
+
+Ask Lindy to prep you for a meeting, draft an email, or turn notes into a checklist, right in Teams. Message it in a private chat, or @mention it in a channel or group chat. Each person links their own Lindy account, so Lindy works with their tools and permissions.
+
+When Lindy needs your OK, like before it sends an email, it asks in the chat with **Approve** and **Deny** buttons.
+
+<div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
+  <div className="video-card">
+    <video
+      src="/lindy-brand-assets/teams/teams-connect-flow.mp4"
+      poster="/lindy-brand-assets/teams/teams-connect-flow.jpg"
+      autoPlay
+      muted
+      loop
+      playsInline
+      style={{ display: 'block', width: '100%', borderRadius: '16px', maxHeight: 'none' }}
+    />
+  </div>
+</div>
+
+<Note>
+  Microsoft Teams is in early access. If you don't see **Microsoft Teams** under **Settings → Integrations**, contact us to turn it on.
+</Note>
+
+## Set up Teams
+
+<Tabs>
+  <Tab title="Admin (first time)">
+    You need to be a Microsoft 365 admin and a Lindy workspace admin. One Microsoft organization links to one Lindy workspace.
+
+    <Steps>
+      <Step title="Add the app to Teams">
+        In Lindy, go to **Settings → Integrations** and click **Download Teams app package** on the **Microsoft Teams** card. Upload it in the Teams admin center under **Teams apps → Manage apps → Upload new app**.
+      </Step>
+      <Step title="Approve Lindy">
+        Message Lindy in Teams and click **Connect your Lindy account**. Click **Continue as Microsoft admin** and accept the permissions.
+      </Step>
+      <Step title="Send the link message">
+        Click **Copy message**, then **Back to Teams**, and send the message to Lindy.
+      </Step>
+    </Steps>
+
+    <Note>
+      Microsoft only asks for sign-in and basic profile. Lindy receives only its private chats and messages that @mention it, and it can't open files in Teams.
+    </Note>
+  </Tab>
+  <Tab title="Everyone else">
+    Once your admin has set up Teams:
+
+    <Steps>
+      <Step title="Message Lindy in Teams">
+        Find Lindy under **Apps** in Teams, send any message, and click **Connect your Lindy account**.
+      </Step>
+      <Step title="Send the link message">
+        Click **Copy message**, then **Back to Teams**, and send the message to Lindy. You're linked.
+      </Step>
+    </Steps>
+  </Tab>
+</Tabs>
+
+## Use Lindy in channels
+
+@mention Lindy and it replies in the thread. Lindy only sees the message that mentions it, so include everything it needs.
+
+<Frame>
+  <img src="/lindy-brand-assets/teams/teams-channel-mention.png" alt="In the Project Apollo channel, Alex @mentions Lindy with launch tasks and owners. Lindy replies in the thread with a launch checklist" />
+</Frame>
+
+## Get routine results in Teams
+
+In a routine, open **Advanced settings** and set **Delivery** to **Teams DM**. Each scheduled run lands in your chat with Lindy.
+
+<Frame>
+  <img src="/lindy-brand-assets/teams/teams-routine-result.png" alt="Lindy posts a Monday pipeline recap in a Teams chat: deals that moved, a renewal closing Friday, and overdue follow-ups" />
+</Frame>
+
+## Limits and troubleshooting
+
+- **No private or shared channels.** Use a standard channel, a group chat, or your private chat.
+- **Test runs stay in Lindy.** Only scheduled or triggered runs go to Teams.
+- **"Ask Lindy for a new link":** the link expired, or your Microsoft organization is linked to another workspace. Message Lindy for a fresh link, or contact us.
+- **Lindy stopped replying:** an admin may have disconnected Teams or unlinked you. Admins manage this on the **Microsoft Teams** card under **Settings → Integrations**.
